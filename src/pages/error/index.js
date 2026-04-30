@@ -1,10 +1,11 @@
 import React from 'react';
-const Error = () => {
 
+const Error = () => {
     return (
         <>
             ERROR
         </>
     );
 };
+
 export default Error;
